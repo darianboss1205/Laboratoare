@@ -31,7 +31,7 @@ const CHEIE = "melodii";
 
 async function incarcaDeLaServer() {
     try {
-        let raspuns = await fetch("./CDs.txt");
+        let raspuns = await fetch("CDs.txt");
 
         if (!raspuns.ok) {
             throw new Error("răspuns " + raspuns.status);

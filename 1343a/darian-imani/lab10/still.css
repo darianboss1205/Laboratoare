@@ -24,17 +24,18 @@ form {
 }
 
 input {
-    padding: 6px;
-    width: 110px;
+    padding: 7px;
+    margin: 4px;
     border: 1px solid #aaa;
-    border-radius: 3px;
+    border-radius: 4px;
 }
 
 button {
     background-color: #f5dfb5;
     color: #333;
     border: 1px solid #d5bd91;
-    padding: 6px 12px;
+    padding: 7px 12px;
+    margin: 3px;
     border-radius: 4px;
     cursor: pointer;
 }
@@ -47,8 +48,8 @@ button:hover {
 table {
     border-collapse: collapse;
     min-width: 550px;
-    background-color: #fffaf1;
     margin-top: 15px;
+    background-color: white;
 }
 
 th, td {
@@ -66,10 +67,6 @@ tr:nth-child(even) {
     background-color: #f0e2c9;
 }
 
-tr:nth-child(odd) {
-    background-color: #fff8ed;
-}
-
 #eroare {
     color: red;
     font-weight: bold;
@@ -78,5 +75,6 @@ tr:nth-child(odd) {
 #stare {
     margin-left: 5px;
 }
+
 
 

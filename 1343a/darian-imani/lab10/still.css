@@ -1,55 +1,82 @@
-
-/* Aspectul general al paginii */
 body {
-    background-color: #f2f2f2;
+    background-color: #fff8ed;
     font-family: Arial, sans-serif;
     color: #333;
-    margin: 20px;
+    margin: 30px;
 }
 
-/* Titlul paginii */
 h1 {
-    color: #2c3e50;
-    text-align: center;
+    color: #541078;
+    font-size: 32px;
 }
 
-/* Tabelul */
-table {
-    border-collapse: collapse;
-    width: 100%;
+a {
+    color: #401080;
+}
+
+a:hover {
+    color: #8b45a8;
+}
+
+form {
     margin-top: 20px;
+    margin-bottom: 15px;
 }
 
-/* Celulele tabelului */
-th, td {
-    border: 1px solid #999;
-    padding: 10px;
-    text-align: left;
+input {
+    padding: 6px;
+    width: 110px;
+    border: 1px solid #aaa;
+    border-radius: 3px;
 }
 
-/* Antetul tabelului */
-th {
-    background-color: #2c3e50;
-    color: white;
-}
-
-/* Rândurile pare au altă culoare */
-tr:nth-child(even) {
-    background-color: #e0e0e0;
-}
-
-/* Butoanele */
 button {
-    background-color: #3498db;
-    color: white;
-    padding: 8px 12px;
-    border: none;
+    background-color: #f5dfb5;
+    color: #333;
+    border: 1px solid #d5bd91;
+    padding: 6px 12px;
     border-radius: 4px;
     cursor: pointer;
 }
 
-/* Culoarea butonului la trecerea cursorului */
 button:hover {
-    background-color: #21618c;
+    background-color: #d7b8ed;
+    color: #401060;
 }
+
+table {
+    border-collapse: collapse;
+    min-width: 550px;
+    background-color: #fffaf1;
+    margin-top: 15px;
+}
+
+th, td {
+    border: 1px solid #c9b99f;
+    padding: 8px;
+    text-align: left;
+}
+
+th {
+    background-color: #570b78;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background-color: #f0e2c9;
+}
+
+tr:nth-child(odd) {
+    background-color: #fff8ed;
+}
+
+#eroare {
+    color: red;
+    font-weight: bold;
+}
+
+#stare {
+    margin-left: 5px;
+}
+
 

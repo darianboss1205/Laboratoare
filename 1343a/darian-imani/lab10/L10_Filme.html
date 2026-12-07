@@ -15,7 +15,7 @@
 <form onsubmit="return adaugaFilm()">
     <input id="titlu" type="text" placeholder="Titlu">
     <input id="an" type="text" placeholder="An apariție">
-    <input id="platforma" type="text" placeholder="Disponibil pe">
+    <input id="platforma" type="text" placeholder="Platformă">
 
     <button type="submit" id="butonFormular">Adaugă</button>
 
@@ -28,9 +28,7 @@
 <p id="eroare"></p>
 
 <p>
-    <button type="button" onclick="incarcaDeLaServer()">
-        Reîncarcă de pe server
-    </button>
+    <button type="button" onclick="incarcaDeLaServer()">Reîncarcă de pe server</button>
     <span id="stare"></span>
 </p>
 
@@ -54,8 +52,7 @@ async function incarcaDeLaServer() {
         salveaza();
         afiseaza();
 
-        document.getElementById("stare").innerHTML =
-            "Încărcat de pe server.";
+        document.getElementById("stare").innerHTML = "Încărcat de pe server.";
 
     } catch (e) {
         document.getElementById("stare").innerHTML =
@@ -68,13 +65,7 @@ function salveaza() {
 }
 
 function afiseaza() {
-    let html = "<tr>" +
-        "<th>Nr.</th>" +
-        "<th>Titlu</th>" +
-        "<th>An apariție</th>" +
-        "<th>Disponibil pe</th>" +
-        "<th>Operații</th>" +
-        "</tr>";
+    let html = "<tr><th>Nr.</th><th>Titlu</th><th>An apariție</th><th>Disponibil pe</th><th>Operații</th></tr>";
 
     for (let i = 0; i < filme.length; i++) {
         html += "<tr>" +
@@ -85,8 +76,7 @@ function afiseaza() {
             "<td>" +
             "<button type='button' onclick='modificaFilm(" + i + ")'>Modifică</button>" +
             "<button type='button' onclick='stergeFilm(" + i + ")'>Șterge</button>" +
-            "</td>" +
-            "</tr>";
+            "</td></tr>";
     }
 
     document.getElementById("tabel").innerHTML = html;
@@ -98,8 +88,7 @@ function stergeFilm(i) {
     salveaza();
     afiseaza();
 
-    document.getElementById("stare").innerHTML =
-        "Date din Local Storage.";
+    document.getElementById("stare").innerHTML = "Date din Local Storage.";
 }
 
 function adaugaFilm() {
@@ -116,8 +105,7 @@ function adaugaFilm() {
         return false;
     }
 
-    if (an === "" || !Number.isInteger(anul) ||
-        anul < 1888 || anul > anCurent) {
+    if (an === "" || !Number.isInteger(anul) || anul < 1888 || anul > anCurent) {
         document.getElementById("eroare").innerHTML =
             "Anul trebuie să fie un număr întreg între 1888 și " + anCurent + ".";
         return false;
@@ -141,8 +129,7 @@ function adaugaFilm() {
     afiseaza();
     golesteFormularul();
 
-    document.getElementById("stare").innerHTML =
-        "Date din Local Storage.";
+    document.getElementById("stare").innerHTML = "Date din Local Storage.";
 
     return false;
 }
@@ -157,8 +144,7 @@ function modificaFilm(i) {
     document.getElementById("butonFormular").innerHTML =
         "Salvează modificarea";
 
-    document.getElementById("butonAnuleaza").style.display =
-        "inline";
+    document.getElementById("butonAnuleaza").style.display = "inline";
 
     document.getElementById("eroare").innerHTML = "";
 }
@@ -175,7 +161,6 @@ function golesteFormularul() {
     document.getElementById("eroare").innerHTML = "";
 
     document.getElementById("butonFormular").innerHTML = "Adaugă";
-
     document.getElementById("butonAnuleaza").style.display = "none";
 
     pozitie = -1;
@@ -183,11 +168,9 @@ function golesteFormularul() {
 
 if (localStorage.getItem(CHEIE)) {
     filme = JSON.parse(localStorage.getItem(CHEIE));
-
     afiseaza();
 
-    document.getElementById("stare").innerHTML =
-        "Date din Local Storage.";
+    document.getElementById("stare").innerHTML = "Date din Local Storage.";
 } else {
     incarcaDeLaServer();
 }
@@ -195,4 +178,3 @@ if (localStorage.getItem(CHEIE)) {
 
 </body>
 </html>
-
